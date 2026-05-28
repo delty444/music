@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты | Жанры музыки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Жанры музыки</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="about.html">Об авторе</a></li>
+                <li><a href="contact.html">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Свяжитесь со мной</h2>
+            
+            <p>Я всегда открыт к общению! Если у вас есть вопросы, предложения или вы просто хотите поделиться своими музыкальными открытиями — пишите!</p>
+        </section>
+
+        <section>
+            <h3>Контактная информация</h3>
+            <ul>
+                <li class="contact-item">
+                    <strong>Email:</strong> 
+                    <span>ivan.music@musicguide.ru</span>
+                    <img src="email.webp" alt="Email" class="contact-icon" width="30" height="30">
+                </li>
+                <li class="contact-item">
+                    <strong>VK:</strong> 
+                    <span>vk.com/music.guide</span>
+                    <img src="vk.png" alt="VK" class="contact-icon" width="30" height="30">
+                </li>
+                <li class="contact-item">
+                    <strong>Telegram:</strong> 
+                    <span>@music_guide</span>
+                    <img src="tg.png" alt="Telegram" class="contact-icon" width="30" height="30">
+                </li>
+                <li class="contact-item">
+                    <strong>YouTube:</strong> 
+                    <span>youtube.com/@musicguide</span>
+                    <img src="youtube.png" alt="YouTube" class="contact-icon" width="30" height="30">
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Напишите мне</h3>
+            
+            <form action="#" method="post">
+                <p>
+                    <label for="name">Ваше имя:</label><br>
+                    <input type="text" id="name" name="name" placeholder="Введите имя" required>
+                </p>
+                
+                <p>
+                    <label for="email">Ваш Email:</label><br>
+                    <input type="email" id="email" name="email" placeholder="Введите email" required>
+                </p>
+                
+                <p>
+                    <label for="subject">Тема сообщения:</label><br>
+                    <select id="subject" name="subject">
+                        <option value="question">Вопрос о сайте</option>
+                        <option value="suggestion">Предложение</option>
+                        <option value="collab">Сотрудничество</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </p>
+                
+                <p>
+                    <label for="message">Сообщение:</label><br>
+                    <textarea id="message" name="message" rows="6" cols="50" placeholder="Напишите что-нибудь..." required></textarea>
+                </p>
+                
+                <p>
+                    <button type="submit">Отправить</button>
+                    <button type="reset">Сбросить</button>
+                </p>
+            </form>
+        </section>
+
+        <section>
+            <h3>Часто задаваемые вопросы</h3>
+            
+            <h4>Как быстро вы отвечаете?</h4>
+            <p>Обычно в течение 1-2 дней. Стараюсь отвечать на все сообщения.</p>
+            
+            <h4>Могу ли я предложить свою статью?</h4>
+            <p>Да, конечно! Если вы разбираетесь в каком-то жанре и хотите написать о нём — свяжитесь со мной, обсудим.</p>
+            
+            <h4>Будет ли сайт развиваться?</h4>
+            <p>Обязательно! В планах добавить больше жанров, подкасты и интерактивные тесты.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Иван Ломакин, 2026</p>
+    </footer>
+
+    <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему">
+        <svg class="light-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+            <path d="M12 18a6 6 0 1 1 0-12 6 6 0 0 1 0 12zm0-2a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM11 1h2v3h-2V1zm0 19h2v3h-2v-3zM3.515 4.929l1.414-1.414L7.05 5.636 5.636 7.05 3.515 4.93zM16.95 18.364l1.414-1.414 2.121 2.121-1.414 1.414-2.121-2.121zm2.121-14.85l1.414 1.415-2.121 2.121-1.414-1.414 2.121-2.121zM5.636 16.95l1.414 1.414-2.121 2.121-1.414-1.414 2.121-2.121zM23 11v2h-3v-2h3zM4 11v2H1v-2h3z"/>
+        </svg>
+        <svg class="dark-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+            <path d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 0 1-4.4 2.26 5.403 5.403 0 0 1-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/>
+        </svg>
+    </button>
+
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        const htmlElement = document.documentElement;
+        
+        const savedTheme = localStorage.getItem('theme');
+        if (savedTheme) {
+            htmlElement.setAttribute('data-theme', savedTheme);
+        } else {
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            htmlElement.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+        }
+        
+        themeToggle.addEventListener('click', () => {
+            const currentTheme = htmlElement.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            htmlElement.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        });
+    </script>
+</body>
+</html>
