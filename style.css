@@ -184,13 +184,11 @@ img {
     display: block;
 }
 
-/* Базовые стили для списков */
 ul {
     list-style: none;
     padding-left: 0;
 }
 
-/* Стандартные стили для обычных li (с нотой) */
 li {
     margin-bottom: 0.75rem;
     padding-left: 1.5rem;
@@ -204,18 +202,16 @@ li::before {
     color: var(--accent);
 }
 
-/* Специальные стили ТОЛЬКО для контактов (переопределяем) */
 .contact-item {
     display: flex !important;
     align-items: center !important;
     flex-wrap: wrap !important;
     gap: 12px !important;
-    padding-left: 1.5rem !important; /* Оставляем место для ноты */
+    padding-left: 1.5rem !important; 
     margin-bottom: 0.75rem !important;
     position: relative !important;
 }
 
-/* Оставляем ноту для контактов */
 .contact-item::before {
     content: "🎵" !important;
     position: absolute !important;
@@ -224,7 +220,6 @@ li::before {
     display: block !important;
 }
 
-/* Стили для элементов внутри contact-item */
 .contact-item strong {
     min-width: 80px;
     font-weight: 600;
@@ -236,7 +231,6 @@ li::before {
     text-decoration: none;
 }
 
-/* Стили для иконок в контактах */
 .contact-icon {
     width: 30px !important;
     height: 30px !important;
@@ -247,7 +241,6 @@ li::before {
     border-radius: 0 !important;
 }
 
-/* Стили для ссылок в контактах */
 .contact-link {
     color: var(--accent);
     text-decoration: none;
@@ -259,7 +252,6 @@ li::before {
     color: var(--accent-hover);
 }
 
-/* Обычные ссылки в списках */
 section ul li a {
     color: var(--accent);
     text-decoration: none;
@@ -354,7 +346,6 @@ footer {
     }
     input, select, textarea { max-width: 100%; }
     
-    /* Адаптив для контактов */
     .contact-item {
         flex-direction: column !important;
         align-items: flex-start !important;
